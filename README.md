@@ -3,6 +3,11 @@
 </p>
 
 <p align="center">
+  <strong><a href="https://venkatreddykatterapalli.github.io/VenkatReddyKatterapalli/">Interactive portfolio &amp; AI lab ↗</a></strong>
+  &nbsp;·&nbsp; <a href="docs/index.html">Website source</a>
+</p>
+
+<p align="center">
   <a href="#engineering-focus">Expertise</a> &nbsp;·&nbsp;
   <a href="#technical-stack">Stack</a> &nbsp;·&nbsp;
   <a href="#engineering-experience">Experience</a> &nbsp;·&nbsp;
@@ -19,6 +24,12 @@
 
 ## About
 
+```text
+~/portfolio $ whoami
+Venkat Reddy — AI Engineer
+Focus: AI agents | RAG | LLM systems | cloud engineering
+```
+
 I'm an AI Engineer building applications that connect language models, knowledge and real-world tools. My experience spans generative AI, retrieval-augmented generation, Python automation, machine learning and cloud deployment.
 
 I'm interested in the engineering behind intelligence: how to make AI systems reliable, grounded, scalable and efficient.
@@ -33,6 +44,26 @@ I'm interested in the engineering behind intelligence: how to make AI systems re
 | **AI backend** | Python, REST APIs, model-powered workflows |
 | **Cloud & data** | Serverless applications, ETL, storage and monitoring |
 | **Machine learning** | Data preparation, modeling and validation |
+
+<details>
+<summary><strong>Explore an AI system architecture</strong></summary>
+
+<br />
+
+```mermaid
+flowchart LR
+    Q[User query] --> O[Orchestrator]
+    O --> A[AI agent]
+    O --> R[Retrieval]
+    A --> T[Tools and APIs]
+    T --> M[Language model]
+    R --> M
+    M --> E[Grounded response]
+```
+
+Conceptual architecture, not a live production trace. Explore the interactive walkthrough in the portfolio website.
+
+</details>
 
 ## Technical stack
 
