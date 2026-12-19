@@ -1,162 +1,65 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Venkat Reddy — AI Engineer. Building intelligence. Engineering reliability." width="100%" />
+  <img src="assets/banner.svg" alt="Venkat Reddy — AI Engineer | Generative AI · RAG · LLM Engineering" width="100%" />
 </p>
 
 <p align="center">
-  <strong><a href="https://venkatreddykatterapalli.github.io/VenkatReddyKatterapalli/">Interactive portfolio &amp; AI lab ↗</a></strong>
-  &nbsp;·&nbsp; <a href="docs/index.html">Website source</a>
+  <a href="https://venkatreddykatterapalli.github.io/VenkatReddyKatterapalli/"><strong>Interactive portfolio</strong></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/venkatkatterapalli"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/VenkatReddyKatterapalli/Python-and-AI-Projects"><strong>AI project repository</strong></a>
 </p>
 
-<p align="center">
-  <a href="#engineering-focus">Expertise</a> &nbsp;·&nbsp;
-  <a href="#technical-stack">Stack</a> &nbsp;·&nbsp;
-  <a href="#engineering-experience">Experience</a> &nbsp;·&nbsp;
-  <a href="#currently-learning">Learning</a>
-</p>
+I'm **Venkat Reddy**, an AI Engineer focused on building reliable LLM applications, retrieval systems and Python-powered automation. I work with model APIs, backend services, evaluation and AWS infrastructure.
 
-<p align="center">
-  <img alt="Python" src="https://img.shields.io/badge/Python-18252D?style=flat-square&logo=python&logoColor=91DCC6" />
-  <img alt="OpenAI" src="https://img.shields.io/badge/OpenAI-18252D?style=flat-square&logo=openai&logoColor=91DCC6" />
-  <img alt="Anthropic" src="https://img.shields.io/badge/Anthropic-18252D?style=flat-square&logo=anthropic&logoColor=91DCC6" />
-  <img alt="LangChain" src="https://img.shields.io/badge/LangChain-18252D?style=flat-square&logo=langchain&logoColor=91DCC6" />
-  <img alt="AWS" src="https://img.shields.io/badge/AWS-18252D?style=flat-square&logo=amazonwebservices&logoColor=91DCC6" />
-</p>
+## Featured projects
 
-## About
-
-```text
-~/portfolio $ whoami
-Venkat Reddy — AI Engineer
-Focus: AI agents | RAG | LLM systems | cloud engineering
-```
-
-I'm an AI Engineer building applications that connect language models, knowledge and real-world tools. My experience spans generative AI, retrieval-augmented generation, Python automation, machine learning and cloud deployment.
-
-I'm interested in the engineering behind intelligence: how to make AI systems reliable, grounded, scalable and efficient.
-
-## Engineering focus
-
-| Discipline | What I work with |
+| **[DocTrace — Document Intelligence](https://github.com/VenkatReddyKatterapalli/Python-and-AI-Projects/tree/main/production-rag-app)** | **[Search Query Anomaly Detection](https://github.com/VenkatReddyKatterapalli/Python-and-AI-Projects/tree/main/search-queries-anomaly-detection)** |
 | :--- | :--- |
-| **AI agents** | Tool calling, task automation, orchestration |
-| **LLM engineering** | Model integration, prompting, response evaluation |
-| **RAG systems** | Embeddings, semantic search, retrieval and grounding |
-| **AI backend** | Python, REST APIs, model-powered workflows |
-| **Cloud & data** | Serverless applications, ETL, storage and monitoring |
-| **Machine learning** | Data preparation, modeling and validation |
+| Production-style RAG application with grounded answers, citations, structured response validation and retrieval filtering. | Guided ML project exploring search performance using Isolation Forest, Pandas and Plotly. |
+| `FastAPI` `LangChain` `Qdrant` `OpenAI / Ollama` `RAGAS` `Docker` | `Python` `scikit-learn` `Pandas` `Plotly` |
+| **20/20 offline integration tests passed** · 10-question evaluation set. Live model quality has not yet been benchmarked. | **1,000 queries analysed** · 10 flagged using a 1% contamination setting, not an accuracy result. |
+| [Architecture, source and setup](https://github.com/VenkatReddyKatterapalli/Python-and-AI-Projects/tree/main/production-rag-app) | [Notebook, dataset and results](https://github.com/VenkatReddyKatterapalli/Python-and-AI-Projects/tree/main/search-queries-anomaly-detection) |
 
-<details>
-<summary><strong>Explore an AI system architecture</strong></summary>
-
-<br />
+### Explore the mechanics
 
 ```mermaid
 flowchart LR
-    Q[User query] --> O[Orchestrator]
-    O --> A[AI agent]
-    O --> R[Retrieval]
-    A --> T[Tools and APIs]
-    T --> M[Language model]
-    R --> M
-    M --> E[Grounded response]
+    Q[Question] --> API[FastAPI]
+    API --> R[LangChain retrieval]
+    R --> V[(Qdrant)]
+    V --> L[LLM]
+    L --> C[Citation validation]
+    C --> A[Grounded answer]
+    classDef core fill:#102d36,stroke:#56e3d3,color:#f0f9fa
+    class API,R,V,L,C core
 ```
 
-Conceptual architecture, not a live production trace. Explore the interactive walkthrough in the portfolio website.
+[**Try the interactive AI lab →**](https://venkatreddykatterapalli.github.io/VenkatReddyKatterapalli/#lab) — explore a local retrieval demo, deterministic tool router, token segmentation, architecture walkthrough and memory estimator. No external model API or credentials required.
 
-</details>
+## Engineering stack
 
-## Technical stack
+| Area | Tools |
+| :--- | :--- |
+| **Backend & data** | Python · SQL · FastAPI · Pydantic · REST APIs · PySpark |
+| **LLM engineering** | OpenAI · Anthropic Claude · Ollama · Hugging Face · Prompt engineering · Structured outputs |
+| **Retrieval & evaluation** | LangChain · Qdrant · FAISS · Embeddings · RAGAS · Semantic search |
+| **Machine learning** | scikit-learn · Pandas · Isolation Forest · Feature engineering |
+| **Cloud & engineering** | AWS Lambda · S3 · API Gateway · Glue · Redshift · CloudWatch · Docker · Git · pytest |
+| **Familiarity / learning** | LangGraph · MCP · CrewAI · Langfuse · CI/CD · LoRA/QLoRA · vLLM |
 
-<details>
-<summary><strong>Generative AI &amp; retrieval</strong></summary>
+## Professional background
 
-<br />
-
-OpenAI API · Anthropic Claude API · LangChain · FAISS · Prompt engineering · Embeddings · RAG
-
-</details>
-
-<details>
-<summary><strong>Programming &amp; machine learning</strong></summary>
-
-<br />
-
-Python · SQL · PySpark · Scikit-learn · Neural networks · Logistic regression · Random forests · SVM · KNN
-
-</details>
+**AI Engineer · Mapple Logic** · 2023–Present  
+Integrated OpenAI and Claude into conversational AI workflows; developed Python and REST API automation; refined and evaluated prompts; and deployed applications using AWS Lambda, S3 and API Gateway. Professional applications are described here, not presented as public source code.
 
 <details>
-<summary><strong>Cloud &amp; data infrastructure</strong></summary>
+<summary><strong>Education</strong></summary>
 
-<br />
-
-**Compute:** AWS Lambda, EC2, API Gateway, SageMaker  
-**Data:** S3, Glue, DMS, Kinesis, Athena, QuickSight  
-**Storage:** RDS, Aurora, DynamoDB, Redshift  
-**Operations:** IAM, VPC, KMS, SNS, SQS, CloudWatch, CloudTrail
+- PG Diploma, Artificial Intelligence and Data Science · Loyalist College, Toronto (2023)
+- B.E., Computer Science and Engineering · New Horizon College of Engineering (2020)
 
 </details>
-
-## Engineering experience
-
-Selected professional and academic work. These descriptions are not links to public repositories.
-
-<details>
-<summary><strong>Conversational AI &amp; automation</strong> — multi-model LLM integration</summary>
-
-<br />
-
-Integrated OpenAI and Anthropic APIs into conversational workflows. Connected model responses to backend services, refined prompts through testing, and deployed applications using AWS Lambda, S3 and API Gateway.
-
-</details>
-
-<details>
-<summary><strong>Document intelligence</strong> — retrieval-augmented generation</summary>
-
-<br />
-
-Built a document Q&A pipeline using chunking, embeddings, FAISS similarity search and LLM-generated responses. Evaluated retrieval relevance and answer accuracy, then tuned retrieval parameters to improve grounding.
-
-</details>
-
-<details>
-<summary><strong>Cloud data pipelines</strong> — AWS ETL &amp; analytics</summary>
-
-<br />
-
-Implemented ingestion into S3, data cleansing and transformation with AWS Glue, analytics-ready storage in Redshift, and monitoring through CloudWatch.
-
-</details>
-
-## Currently learning
-
-**Rust × AI systems engineering**
-
-Exploring how Rust can complement Python in memory-sensitive and latency-sensitive AI workloads, with an emphasis on measuring improvements rather than assuming them.
-
-<details>
-<summary><strong>Explore my learning focus</strong></summary>
-
-<br />
-
-- Ownership, borrowing, lifetimes and memory safety
-- Allocation-aware design, buffer reuse and fewer data copies
-- Concurrency, parallelism and asynchronous execution
-- Memory profiling, latency and throughput benchmarking
-- Python–Rust interoperability using PyO3 and maturin
-- Efficient retrieval, model-serving infrastructure and inference optimization
-
-</details>
-
-## Education
-
-**Postgraduate Diploma · Artificial Intelligence and Data Science**  
-Loyalist College, Toronto, Canada
-
-**Bachelor's degree · Computer Science Engineering**  
-New Horizon College of Engineering, India
 
 ---
 
 <p align="center"><strong>Build for correctness. Measure performance. Optimize with evidence.</strong></p>
-<p align="center"><sub>Open to collaboration in AI engineering and intelligent systems.</sub></p>
+<p align="center"><a href="https://www.linkedin.com/in/venkatkatterapalli">Connect on LinkedIn</a> · <a href="https://venkatreddykatterapalli.github.io/VenkatReddyKatterapalli/">Explore my portfolio</a></p>
