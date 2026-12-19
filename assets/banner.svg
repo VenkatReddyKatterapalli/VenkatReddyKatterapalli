@@ -23,7 +23,7 @@
   <text x="48" y="58" fill="#6cebd5" font-size="15" font-weight="700" letter-spacing="3">AI ENGINEER</text>
   <text x="45" y="142" fill="#f4f7ff" font-size="74" font-weight="700" letter-spacing="-3">Venkat Reddy</text>
   <text x="49" y="190" fill="#ccd8e2" font-size="24">Building reliable AI systems.</text>
-  <text x="49" y="252" fill="#a4bcca" font-size="17" font-weight="600">GENERATIVE AI  /  RAG  /  LLM ENGINEERING</text>
+  <text x="49" y="252" fill="#a4bcca" font-size="15" font-weight="600">GENERATIVE AI  /  RAG  /  AGENTIC AI  /  LLMOPS</text>
  </g>
  <g stroke="#365765" stroke-width="1.5" fill="none">
  <path d="M813 77H852L897 132H935M813 165H935M813 253H852L897 198H935M1008 132H1040L1090 77H1146M1008 165H1146M1008 198H1040L1090 253H1146"/>
