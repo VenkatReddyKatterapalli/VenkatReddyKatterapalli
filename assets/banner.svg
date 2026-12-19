@@ -1,35 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
-  <title id="title">Venkat Reddy — AI Engineer</title>
-  <desc id="desc">Building intelligence. Engineering reliability. A restrained network diagram represents AI systems and data flow.</desc>
-  <defs>
-    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0B1119"/><stop offset="1" stop-color="#14242B"/></linearGradient>
-    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#7ED8BE" stop-opacity=".15"/><stop offset=".55" stop-color="#7ED8BE"/><stop offset="1" stop-color="#7ED8BE" stop-opacity=".15"/></linearGradient>
-    <radialGradient id="glow"><stop stop-color="#7ED8BE" stop-opacity=".09"/><stop offset="1" stop-color="#7ED8BE" stop-opacity="0"/></radialGradient>
-    <style>
-      .signal { animation: travel 5s ease-in-out 2; }
-      @keyframes travel { 0%,100% { opacity:.45; } 50% { opacity:1; } }
-      @media (prefers-reduced-motion: reduce) { .signal { animation:none; } }
-    </style>
-  </defs>
-  <rect width="1200" height="320" rx="18" fill="url(#background)"/>
-  <rect x=".75" y=".75" width="1198.5" height="318.5" rx="17" fill="none" stroke="#35434B"/>
-  <circle cx="995" cy="154" r="170" fill="url(#glow)"/>
-  <g font-family="Arial, Helvetica, sans-serif">
-    <text x="56" y="55" font-size="14" fill="#91DCC6" font-weight="600" letter-spacing="3.2">AI ENGINEER</text>
-    <path d="M56 75H710" stroke="#53646E" stroke-opacity=".4"/>
-    <text x="52" y="148" font-size="68" fill="#F4F7F9" font-weight="700" letter-spacing="-2">Venkat Reddy</text>
-    <text x="57" y="195" font-size="25" fill="#CBD5DC" font-weight="400">Building intelligence. Engineering reliability.</text>
-    <text x="57" y="265" font-size="16" fill="#A6BABF" letter-spacing="1.2">LLM SYSTEMS   /   AI AGENTS   /   RAG   /   CLOUD</text>
-  </g>
-  <g fill="none" stroke="#6D908F" stroke-width="1.3" opacity=".55">
-    <path d="M805 88H856L906 132H961M805 160H961M805 232H856L906 188H961M1017 132H1068L1117 88H1151M1017 160H1151M1017 188H1068L1117 232H1151"/>
-    <rect x="961" y="107" width="56" height="106" rx="12"/>
-    <rect x="975" y="121" width="28" height="78" rx="6" stroke="#91DCC6"/>
-  </g>
-  <path d="M805 160H975M1003 160H1151" stroke="url(#line)" stroke-width="2"/>
-  <g fill="#0F1C22" stroke="#91DCC6" stroke-width="1.5">
-    <circle cx="805" cy="88" r="5"/><circle cx="805" cy="160" r="5"/><circle cx="805" cy="232" r="5"/><circle cx="1151" cy="88" r="5"/><circle cx="1151" cy="160" r="5"/><circle cx="1151" cy="232" r="5"/>
-  </g>
-  <g class="signal" fill="#91DCC6"><circle cx="989" cy="160" r="6"/><circle cx="906" cy="160" r="3"/><circle cx="1068" cy="160" r="3"/></g>
-  <g font-family="Arial, Helvetica, sans-serif" font-size="11" letter-spacing="1.8" fill="#859D9F"><text x="805" y="55">INPUT</text><text x="968" y="87">CORE</text><text x="1101" y="55">OUTPUT</text></g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="t d">
+<title id="t">Venkat Reddy — AI Engineer</title><desc id="d">Dark technology-inspired banner, with animated teal signals along a document retrieval pipeline.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#080f1a"/><stop offset="1" stop-color="#132732"/></linearGradient>
+ <linearGradient id="accent"><stop stop-color="#6cebd5"/><stop offset="1" stop-color="#70a7ff"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#56e3d3" stop-opacity=".18"/><stop offset="1" stop-color="#56e3d3" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#9badbd" stroke-opacity=".065"/></pattern>
+ <clipPath id="clip"><rect width="1200" height="330" rx="20"/></clipPath>
+ <style>
+ .signal{animation:signal 3.2s ease-in-out 3;transform-box:fill-box;transform-origin:center}
+ .signal.two{animation-delay:.8s}.signal.three{animation-delay:1.5s}
+ .track{stroke-dasharray:3 8;animation:stream 2.6s linear 4}
+ @keyframes signal{50%{opacity:1;transform:scale(1.6)}}
+ @keyframes stream{to{stroke-dashoffset:-44}}
+ @media(prefers-reduced-motion:reduce){.signal,.track{animation:none}}
+ </style>
+</defs>
+<g clip-path="url(#clip)">
+ <rect width="1200" height="330" fill="url(#bg)"/><rect width="1200" height="330" fill="url(#grid)"/>
+ <circle cx="1010" cy="170" r="240" fill="url(#halo)"/>
+ <path d="M0 329H1200" stroke="url(#accent)" stroke-width="3"/>
+ <g font-family="Arial, Helvetica, sans-serif">
+  <text x="48" y="58" fill="#6cebd5" font-size="15" font-weight="700" letter-spacing="3">AI ENGINEER</text>
+  <text x="45" y="142" fill="#f4f7ff" font-size="74" font-weight="700" letter-spacing="-3">Venkat Reddy</text>
+  <text x="49" y="190" fill="#ccd8e2" font-size="24">Building reliable AI systems.</text>
+  <text x="49" y="252" fill="#a4bcca" font-size="17" font-weight="600">GENERATIVE AI  /  RAG  /  LLM ENGINEERING</text>
+ </g>
+ <g stroke="#365765" stroke-width="1.5" fill="none">
+ <path d="M813 77H852L897 132H935M813 165H935M813 253H852L897 198H935M1008 132H1040L1090 77H1146M1008 165H1146M1008 198H1040L1090 253H1146"/>
+ <rect x="935" y="115" width="73" height="101" rx="12" stroke="#6cebd5"/>
+ <rect x="948" y="128" width="47" height="75" rx="7" stroke="#547d8c"/>
+ </g>
+ <path class="track" d="M813 165H935M1008 165H1146M813 77H852L897 132H935M1008 198H1040L1090 253H1146" fill="none" stroke="url(#accent)" stroke-width="2.6"/>
+ <g fill="#6cebd5" opacity=".7"><circle class="signal" cx="813" cy="77" r="5"/><circle class="signal two" cx="971" cy="165" r="10"/><circle class="signal three" cx="1146" cy="253" r="6"/></g>
+ <g fill="#90aab9" font-family="Arial,Helvetica,sans-serif" font-size="12" letter-spacing="1.5"><text x="806" y="46">INPUT</text><text x="942" y="100">RETRIEVE</text><text x="1090" y="46">ANSWER</text></g>
+</g><rect x="1" y="1" width="1198" height="328" rx="19" fill="none" stroke="#324b5a"/></svg>
